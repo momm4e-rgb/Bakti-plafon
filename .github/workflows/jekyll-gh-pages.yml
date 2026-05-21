@@ -1,0 +1,10 @@
+            - name: Read Property
+  # You may pin to the exact commit or the version.
+  # uses: Reedyuk/read-properties@cd086b644962c90c34bf92d6ab9809b576973bd2
+  uses: Reedyuk/read-properties@v1.0.4
+  with:
+    # The path to properties file to read
+    path: 
+    # The property you want to read
+    property: 
+          
